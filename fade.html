@@ -1,0 +1,28 @@
+<html>
+<head>
+<title></title>
+<style>
+    #box1
+    {
+        background-color:rgb(236, 22, 22);
+        padding: 100px;
+        margin: 100px;
+        border:2px solid;
+        border-color: rgb(4, 252, 37);
+    }
+</style>
+</head>
+<body>
+    <script src="jquery.js"></script>
+    <script>
+        $(document).ready(function(){
+            $("button").click(function(){
+                $("#box1").fadeTo("slow",1);
+            });
+        });
+    </script>
+    <div id="box1">
+        </div>
+        <button>FadeIn</button>
+</body>
+</html>
